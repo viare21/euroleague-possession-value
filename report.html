@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Possession Value: EuroLeague Analysis</title>
+<meta name="author" content="Federico Viarengo">
+<meta name="description" content="Every possession of 11 EuroLeague seasons, rebuilt from the play-by-play log, to measure how many points it produces depending on how it started and how early the team attacks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -65,6 +67,13 @@
     font-size: 18px;
     color: var(--text-muted);
     max-width: 58ch;
+  }
+
+  .byline {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 16px;
   }
 
   /* ---------- SCOREBOARD ---------- */
@@ -254,9 +263,10 @@
 <div class="wrap">
 
   <div class="hero">
-    <div class="eyebrow">EuroLeague · Play-by-Play Data · 2015-2025</div>
+    <div class="eyebrow">EuroLeague | Play-by-Play Data | 2015-2025</div>
     <h1>What is a possession really worth?</h1>
     <p class="subtitle">Every possession of 11 EuroLeague seasons, rebuilt from the play-by-play log, to measure how many points it produces depending on how it started and how early the team attacks.</p>
+    <p class="byline"><a href="https://federicoviarengo.com/">Federico Viarengo</a> | Published November 2026</p>
 
     <div class="scoreboard">
       <div class="stat">
